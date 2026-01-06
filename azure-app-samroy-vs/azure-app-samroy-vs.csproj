@@ -5,6 +5,13 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>azure_app_samroy_vs</RootNamespace>
+    <ApplicationInsightsResourceId>/subscriptions/2a098ccb-6469-41a4-b69e-ca7d4ffe54cf/resourceGroups/az-app-samroy-rg/providers/microsoft.insights/components/az-app-samroy</ApplicationInsightsResourceId>
+    <UserSecretsId>7f95764e-bce9-4b85-98e9-659ac642d21b</UserSecretsId>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" Version="1.17.0" />
+    <PackageReference Include="Microsoft.ApplicationInsights.AspNetCore" Version="2.23.0" />
+  </ItemGroup>
 
 </Project>
